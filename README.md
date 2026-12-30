@@ -1,8 +1,8 @@
 # Your Bus Drove Right Past Your Stop — One-Sentence Excuse
 
-[![make.fun competition](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/badge.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![make.fun rank](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/badge/rank.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![make.fun reward](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/badge/reward.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![make.fun competition](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![make.fun rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/lerrboyy/bus-stop-line-20261230/rank.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![make.fun reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/lerrboyy/bus-stop-line-20261230/reward.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 
 A tiny deterministic program that writes one sentence — the excuse the bus
 itself would make for sailing past a waving rider — to the entry file.
